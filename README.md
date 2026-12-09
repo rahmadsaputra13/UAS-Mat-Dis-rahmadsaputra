@@ -4,9 +4,9 @@ Proyek ini memodelkan hierarki layanan akademik dengan pohon biner dan rute anta
 
 Proyek UAS Matematika Diskrit, Teknik Informatika, STMIK Antar Bangsa, 2026.
 
-- Penulis: [ISI NAMA DAN NIM]
+- Penulis: [Rahmad Saputra NIM: 2510076]
 - Jalur: A (perorangan)
-- Dosen pengampu: [ISI NAMA DOSEN]
+- Dosen pengampu: [SIGIT WIJANARKO, S.Kom., M.Kom]
 
 ## Ringkasan
 Skrip W1 membangun pohon biner hierarki layanan akademik sintetis dengan 10 simpul dan menyediakan preorder, inorder, postorder, serta tinggi pohon. Skrip W2 mencari jarak terpendek pada jaringan fasilitas sintetis dengan Dijkstra dan mencetak tabel iterasi. Skrip pilihan P3 menghasilkan tabel kebenaran dan memeriksa kesetaraan proposisi.
