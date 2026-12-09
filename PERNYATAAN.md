@@ -1,6 +1,6 @@
 # Pernyataan Integritas Akademik dan Penggunaan AI
 
-- Penulis: [ISI NAMA DAN NIM]
+- Penulis: [Rahmad Saputra NIM: 2510076]
 - Jalur: A (perorangan) — ubah jika mengikuti Jalur B.
 
 ## Penggunaan alat bantu
