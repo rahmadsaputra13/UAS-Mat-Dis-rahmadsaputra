@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Jika menggunakan karya ini, silakan sitasi sebagai proyek mahasiswa."
+title: "Portofolio UAS Matematika Diskrit"
+authors:
+  - family-names: "[Nama Penulis]"
+    given-names: "[Nama]"
+version: 1.0.0
+date-released: 2026-12-09
+license: MIT
