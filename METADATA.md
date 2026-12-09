@@ -1,7 +1,7 @@
 # Metadata Karya
 
 - Judul: Portofolio Skrip Solusi Matematika Diskrit
-- Penulis: [ISI NAMA DAN NIM]
+- Penulis: [Rahmad Saputra NIM: 2510076]
 - Program studi: Teknik Informatika
 - Institusi: STMIK Antar Bangsa
 - Semester: 3
