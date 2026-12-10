@@ -2,11 +2,11 @@
 
 [Satu kalimat: masalah apa yang dipecahkan program ini.]
 
-Proyek UAS Matematika Diskrit, [Program Studi], [Nama Kampus], [Tahun].
+Proyek UAS Matematika Diskrit, [Teknik Informatika], [STMIK Antar Bangsa], [2026/2027].
 
-- Penulis: [Nama (NIM)]; untuk kelompok tulis semua anggota
-- Jalur: [A perorangan atau B kelompok]
-- Dosen pengampu: [Nama]
+- Penulis: [Rahmad saputra 2510076]; 
+- Jalur: [A perorangan ]
+- Dosen pengampu: [SIGIT WIJANARKO, S.Kom., M.Kom]
 
 ## Ringkasan
 
